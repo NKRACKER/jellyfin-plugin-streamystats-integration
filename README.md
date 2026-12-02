@@ -28,10 +28,9 @@ Streamystats bietet keinen stabilen Token-Exchange, der eine Jellyfin-Websession
 Nach der ersten Veröffentlichung lautet die Katalog-URL:
 
 ```text
-https://raw.githubusercontent.com/OWNER/REPOSITORY/main/manifest.json
+https://raw.githubusercontent.com/NKRACKER/jellyfin-plugin-streamystats-integration/main/manifest.json
 ```
 
-`OWNER/REPOSITORY` wird beim Veröffentlichen dieses Projekts durch den tatsächlichen öffentlichen GitHub-Pfad ersetzt. Danach in Jellyfin 12:
 
 1. Dashboard → Plugins → Repositories → `+` öffnen.
 2. Einen Namen wie `Streamystats Integration` und die obige Manifest-URL eintragen.
